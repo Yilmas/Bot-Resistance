@@ -38,8 +38,22 @@ return {
     order = "a",
     tiers = {
       {decrease = 1, percent = 25, count = 250, time = 30, packs = base_packs},
-      {decrease = 3, percent = 65, count = 500, time = 45, packs = utility_packs},
-      {decrease = 6, percent = 95, count = 1000, time = 60, packs = space_packs}
+      {
+        decrease = 3,
+        percent = 65,
+        count = 500,
+        time = 45,
+        packs = utility_packs,
+        additional_prerequisites = {"utility-science-pack"}
+      },
+      {
+        decrease = 6,
+        percent = 95,
+        count = 1000,
+        time = 60,
+        packs = space_packs,
+        additional_prerequisites = {"space-science-pack"}
+      }
     }
   },
   fire = {
@@ -49,14 +63,23 @@ return {
     order = "b",
     tiers = {
       {decrease = 0, percent = 25, count = 250, time = 30, packs = base_packs},
-      {decrease = 1, percent = 65, count = 500, time = 45, packs = utility_packs},
+      {
+        decrease = 1,
+        percent = 65,
+        count = 500,
+        time = 45,
+        packs = utility_packs,
+        additional_prerequisites = {"utility-science-pack"}
+      },
       {
         decrease = 3,
         percent = 95,
         count = 1000,
         time = 60,
         packs = space_packs,
-        space_age_pack = "metallurgic-science-pack"
+        space_age_pack = "metallurgic-science-pack",
+        base_game_prerequisites = {"space-science-pack"},
+        space_age_prerequisites = {"metallurgic-science-pack"}
       }
     }
   },
@@ -68,13 +91,31 @@ return {
     order = "c",
     tiers = {
       {decrease = 10, percent = 25, count = 250, time = 30, packs = base_packs},
-      {decrease = 30, percent = 65, count = 500, time = 45, packs = utility_packs},
-      {decrease = 60, percent = 95, count = 1000, time = 60, packs = space_packs}
+      {
+        decrease = 30,
+        percent = 65,
+        count = 500,
+        time = 45,
+        packs = utility_packs,
+        additional_prerequisites = {"utility-science-pack"}
+      },
+      {
+        decrease = 60,
+        percent = 95,
+        count = 1000,
+        time = 60,
+        packs = space_packs,
+        additional_prerequisites = {"space-science-pack"}
+      }
     }
   },
   electric = {
     space_age_only = true,
-    prerequisites = {"robotics", "electromagnetic-science-pack"},
+    prerequisites = {
+      "robotics",
+      "utility-science-pack",
+      "electromagnetic-science-pack"
+    },
     tint = {r = 0.25, g = 0.65, b = 1, a = 1},
     order = "d",
     tiers = {
@@ -103,7 +144,11 @@ return {
   },
   acid = {
     space_age_only = true,
-    prerequisites = {"robotics", "agricultural-science-pack"},
+    prerequisites = {
+      "robotics",
+      "utility-science-pack",
+      "agricultural-science-pack"
+    },
     tint = {r = 0.45, g = 1, b = 0.15, a = 1},
     order = "e",
     tiers = {

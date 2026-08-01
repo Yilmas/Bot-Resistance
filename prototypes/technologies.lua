@@ -46,9 +46,33 @@ local function make_technology(
   local prerequisites
 
   if tier_number == 1 then
-    prerequisites = definition.prerequisites
+    prerequisites = {}
+
+    for index, prerequisite in ipairs(definition.prerequisites) do
+      prerequisites[index] = prerequisite
+    end
   else
     prerequisites = {"bot-resistance-" .. damage_type .. "-" .. (tier_number - 1)}
+  end
+
+  if tier.additional_prerequisites then
+    for _, prerequisite in ipairs(tier.additional_prerequisites) do
+      prerequisites[#prerequisites + 1] = prerequisite
+    end
+  end
+
+  local conditional_prerequisites
+
+  if space_age_enabled then
+    conditional_prerequisites = tier.space_age_prerequisites
+  else
+    conditional_prerequisites = tier.base_game_prerequisites
+  end
+
+  if conditional_prerequisites then
+    for _, prerequisite in ipairs(conditional_prerequisites) do
+      prerequisites[#prerequisites + 1] = prerequisite
+    end
   end
 
   return {

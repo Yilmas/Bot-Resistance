@@ -1,4 +1,11 @@
 ---------------------------------------------------------------------------------------------------
+Version: 1.0.1
+Date: 2026-08-01
+  Bugfixes:
+    - Resistance technologies now require each newly introduced science-pack
+      technology at the first tier that uses it.
+
+---------------------------------------------------------------------------------------------------
 Version: 1.0.0
 Date: 2026-08-01
   Changes:
