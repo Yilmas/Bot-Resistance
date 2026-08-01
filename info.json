@@ -8,5 +8,6 @@
     "base >= 2.1",
     "? space-age"
   ],
-  "description": "Adds physical and fire resistance research for construction and logistic robots, plus Space Age electric and acid research. Optional explosion research is available through a startup setting."
+  "description": "Adds physical and fire resistance research for construction and logistic robots, plus Space Age electric and acid research. Optional explosion research is available through a startup setting.",
+	"homepage": "https://github.com/Yilmas/Bot-Resistance"
 }

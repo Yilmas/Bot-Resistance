@@ -1,7 +1,11 @@
+
+
 # Bot Resistance
 
 Bot Resistance adds research that improves the survivability of construction
 and logistic robots. Every resistance has three tiers.
+
+[![latest tag](https://badgen.net/github/tag/Yilmas/bot-resistance)](https://badgen.net/github/tag/Yilmas/bot-resistance)
 
 ## Research
 
