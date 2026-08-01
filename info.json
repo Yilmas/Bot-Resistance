@@ -1,0 +1,12 @@
+{
+  "name": "bot-resistance",
+  "version": "1.0.0",
+  "title": "Bot Resistance",
+  "author": "Yilmas",
+  "factorio_version": "2.1",
+  "dependencies": [
+    "base >= 2.1",
+    "? space-age"
+  ],
+  "description": "Adds physical and fire resistance research for construction and logistic robots, plus Space Age electric and acid research. Optional explosion research is available through a startup setting."
+}

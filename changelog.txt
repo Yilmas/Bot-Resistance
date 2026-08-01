@@ -1,0 +1,7 @@
+---------------------------------------------------------------------------------------------------
+Version: 1.0.0
+Date: 2026-08-01
+  Changes:
+    - Initial v1.0.0 release
+  Features:
+    - Compatible with Factorio 2.1 and Space Age
